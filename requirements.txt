@@ -1,0 +1,12 @@
+python-telegram-bot==20.7
+transformers==4.36.2
+torch>=2.5.1
+torchvision>=0.20.1
+torchaudio>=2.5.1
+accelerate==0.25.0
+bitsandbytes==0.41.3
+datasets==2.15.0
+tokenizers==0.15.0
+safetensors==0.4.1
+python-dotenv==1.0.0
+numpy<2.0.0

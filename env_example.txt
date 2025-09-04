@@ -1,0 +1,7 @@
+# Telegram Bot Configuration
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+TELEGRAM_PROVIDER_TOKEN=your_telegram_payment_provider_token_here
+
+# Optional: Model Configuration
+# MODEL_NAME=ai-forever/rugpt3large_based_on_gpt2
+# MAX_CONVERSATION_LENGTH=20
